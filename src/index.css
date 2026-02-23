@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Lora:ital,wght@0,400..700;1,400..700&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #ec4d13;
+  --color-background-light: #f8f6f6;
+  --color-background-dark: #221510;
+  --color-surface-light: #efebe9;
+  --color-text-main: #2c2c2a;
+  --color-text-muted: #5d5d5b;
+
+  --font-display: "Newsreader", serif;
+  --font-body: "Lora", serif;
+  --font-sans: "DM Sans", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-background-light text-text-main font-body antialiased selection:bg-primary/20 selection:text-primary;
+  }
+}
